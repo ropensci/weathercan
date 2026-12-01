@@ -352,6 +352,7 @@ contributing](CONTRIBUTING.md)
 
 
 
+
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
 <!-- prettier-ignore-start -->
 <!-- markdownlint-disable -->
@@ -491,7 +492,7 @@ All contributions to this project are gratefully acknowledged using the [`allcon
 </td>
 <td align="center">
 <a href="https://github.com/durraniu">
-<img src="https://avatars.githubusercontent.com/u/7092652?u=39e2ddc26666c054fec46b0a43e8f3b3e51ff57a&v=4" width="100px;" alt=""/>
+<img src="https://avatars.githubusercontent.com/u/7092652?u=f630ed8c635d0e68dc374fdd0e36246259e939a4&v=4" width="100px;" alt=""/>
 </a><br>
 <a href="https://github.com/ropensci/weathercan/issues?q=is%3Aissue+author%3Adurraniu">durraniu</a>
 </td>
@@ -525,7 +526,7 @@ All contributions to this project are gratefully acknowledged using the [`allcon
 </td>
 <td align="center">
 <a href="https://github.com/essicolo">
-<img src="https://avatars.githubusercontent.com/u/5118227?u=96e19b82af1f2cfcfbfd1a108ce2434b279f8079&v=4" width="100px;" alt=""/>
+<img src="https://avatars.githubusercontent.com/u/5118227?u=b4955e8e1943e287faeaef31341678713155f76b&v=4" width="100px;" alt=""/>
 </a><br>
 <a href="https://github.com/ropensci/weathercan/issues?q=is%3Aissue+author%3Aessicolo">essicolo</a>
 </td>
@@ -759,6 +760,12 @@ All contributions to this project are gratefully acknowledged using the [`allcon
 </a><br>
 <a href="https://github.com/ropensci/weathercan/issues?q=is%3Aissue+author%3Aal-obrien">al-obrien</a>
 </td>
+<td align="center">
+<a href="https://github.com/kleeuw">
+<img src="https://avatars.githubusercontent.com/u/155994018?v=4" width="100px;" alt=""/>
+</a><br>
+<a href="https://github.com/ropensci/weathercan/issues?q=is%3Aissue+author%3Akleeuw">kleeuw</a>
+</td>
 </tr>
 
 </table>
@@ -783,7 +790,7 @@ All contributions to this project are gratefully acknowledged using the [`allcon
 </td>
 <td align="center">
 <a href="https://github.com/rajeshroy402">
-<img src="https://avatars.githubusercontent.com/u/40631866?u=a0340377b75b6f8038d009d2474131014a4ed0f6&v=4" width="100px;" alt=""/>
+<img src="https://avatars.githubusercontent.com/u/40631866?u=80c6ea8eb87c112e5b486fd19cb6051c309b1af2&v=4" width="100px;" alt=""/>
 </a><br>
 <a href="https://github.com/ropensci/weathercan/issues?q=is%3Aissue+commenter%3Arajeshroy402">rajeshroy402</a>
 </td>
@@ -840,6 +847,7 @@ All contributions to this project are gratefully acknowledged using the [`allcon
 <!-- markdownlint-enable -->
 <!-- prettier-ignore-end -->
 <!-- ALL-CONTRIBUTORS-LIST:END -->
+
 
 
 
